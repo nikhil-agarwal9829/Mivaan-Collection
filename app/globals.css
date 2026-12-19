@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+:root {
+  --bg-cream: #faf6f0;
+  --bg-beige: #f2eae0;
+  --bg-white: #ffffff;
+  --bg-blush: #ebd5d2;
+  --bg-blush-soft: #f6e9e7;
+
+  --ink-primary: #231b17;
+  --ink-secondary: #6e5d54;
+  --ink-muted: #98867c;
+
+  --accent-brown: #6b4c3b;
+  --accent-espresso: #3e2a20;
+  --accent-rose: #c98e89;
+
+  --border-sand: #e6dcd0;
+  --border-strong: #d5c6b5;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    background-color: var(--bg-cream);
+    color: var(--ink-primary);
+    font-family: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+    overflow-x: hidden;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: var(--font-display), Georgia, serif;
+  }
+}
+
+/* Custom utility classes for editorial boutique feel */
+.atelier-card {
+  background-color: var(--bg-white);
+  border: 1px solid var(--border-sand);
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.28s ease;
+}
+
+.atelier-card:hover {
+  border-color: var(--border-strong);
+  box-shadow: 0 14px 36px -18px rgba(62, 42, 32, 0.22);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

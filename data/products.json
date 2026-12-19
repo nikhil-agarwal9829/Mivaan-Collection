@@ -1,0 +1,152 @@
+{
+  "products": [
+    {
+      "id": "product-001",
+      "name": "Chanderi Pastel Rose Kurti",
+      "slug": "chanderi-pastel-rose-kurti",
+      "description": "Breathable ivory Chanderi cotton kurti detailed with delicate pastel rose floral embroidery along the yoke and cuffs. Ideal for daytime gatherings and understated festive elegance.",
+      "categoryId": "kurtis",
+      "images": [
+        "/images/products/kurtis/chanderi-floral-kurti.jpg",
+        "/images/products/kurtis/rose-linen-kurti-look.jpg"
+      ],
+      "mainImage": "/images/products/kurtis/chanderi-floral-kurti.jpg",
+      "price": 1499,
+      "originalPrice": 1899,
+      "minPrice": null,
+      "maxPrice": null,
+      "sizes": ["S", "M", "L", "XL"],
+      "colours": ["Ivory", "Pastel Pink"],
+      "availability": "available",
+      "isFeatured": true,
+      "createdAt": "2026-12-19T11:00:00Z",
+      "updatedAt": "2026-12-19T11:00:00Z"
+    },
+    {
+      "id": "product-002",
+      "name": "Blush Linen Relaxed Co-ord Set",
+      "slug": "blush-linen-relaxed-co-ord-set",
+      "description": "Two-piece tailored linen co-ord set featuring a relaxed button-down tunic shirt and wide-leg trousers in muted blush beige. Soft drape with side pockets.",
+      "categoryId": "co-ord-sets",
+      "images": [
+        "/images/products/co-ord-sets/blush-linen-coord.jpg"
+      ],
+      "mainImage": "/images/products/co-ord-sets/blush-linen-coord.jpg",
+      "price": 2199,
+      "originalPrice": 2699,
+      "minPrice": null,
+      "maxPrice": null,
+      "sizes": ["XS", "S", "M", "L"],
+      "colours": ["Pastel Pink", "Beige"],
+      "availability": "available",
+      "isFeatured": true,
+      "createdAt": "2026-12-19T11:10:00Z",
+      "updatedAt": "2026-12-19T11:10:00Z"
+    },
+    {
+      "id": "product-003",
+      "name": "Piped Cotton-Modal Night Suit",
+      "slug": "piped-cotton-modal-night-suit",
+      "description": "Ultra-soft pastel blush cotton-modal pajama set finished with crisp ivory contrast piping and mother-of-pearl buttons for cloud-like comfort all night.",
+      "categoryId": "night-suits",
+      "images": [
+        "/images/products/night-suits/blush-piped-night-suit.jpg"
+      ],
+      "mainImage": "/images/products/night-suits/blush-piped-night-suit.jpg",
+      "price": 1299,
+      "originalPrice": 1599,
+      "minPrice": null,
+      "maxPrice": null,
+      "sizes": ["S", "M", "L", "XL", "XXL"],
+      "colours": ["Pastel Pink", "Cream"],
+      "availability": "available",
+      "isFeatured": true,
+      "createdAt": "2026-12-19T11:20:00Z",
+      "updatedAt": "2026-12-19T11:20:00Z"
+    },
+    {
+      "id": "product-004",
+      "name": "Organic Botanical Kids T-Shirt",
+      "slug": "organic-botanical-kids-tshirt",
+      "description": "Pre-washed 100% organic combed cotton kids T-shirt with gentle botanical prints. Tag-free neck seam for extra comfort during active play.",
+      "categoryId": "kids-tshirts",
+      "images": [
+        "/images/products/kids-tshirts/organic-botanical-tee.jpg"
+      ],
+      "mainImage": "/images/products/kids-tshirts/organic-botanical-tee.jpg",
+      "price": 499,
+      "originalPrice": 699,
+      "minPrice": null,
+      "maxPrice": null,
+      "sizes": ["2-3Y", "4-5Y", "6-7Y", "8-9Y"],
+      "colours": ["Sage", "Cream"],
+      "availability": "available",
+      "isFeatured": true,
+      "createdAt": "2026-12-19T11:30:00Z",
+      "updatedAt": "2026-12-19T11:30:00Z"
+    },
+    {
+      "id": "product-005",
+      "name": "Beige Organza Silk Kurta Ensemble",
+      "slug": "beige-organza-silk-kurta-ensemble",
+      "description": "Three-piece women's festive kurta ensemble in warm sand beige silk-blend paired with a sheer pastel blush organza dupatta and straight trousers.",
+      "categoryId": "womens-wear",
+      "images": [
+        "/images/products/womens-wear/ivory-organza-kurta-set.jpg"
+      ],
+      "mainImage": "/images/products/womens-wear/ivory-organza-kurta-set.jpg",
+      "price": 2899,
+      "originalPrice": 3499,
+      "minPrice": null,
+      "maxPrice": null,
+      "sizes": ["S", "M", "L", "XL"],
+      "colours": ["Beige", "Pastel Pink"],
+      "availability": "available",
+      "isFeatured": false,
+      "createdAt": "2026-12-19T11:40:00Z",
+      "updatedAt": "2026-12-19T11:40:00Z"
+    },
+    {
+      "id": "product-006",
+      "name": "Pastel Organic Kids Comfort Set",
+      "slug": "pastel-organic-kids-comfort-set",
+      "description": "Coordinated organic cotton kids wear set crafted in soft dusty rose and warm beige tones. Gentle elasticated waist and breathable weave.",
+      "categoryId": "kids-wear",
+      "images": [
+        "/images/products/kids-wear/pastel-cotton-kids-set.jpg"
+      ],
+      "mainImage": "/images/products/kids-wear/pastel-cotton-kids-set.jpg",
+      "price": 899,
+      "originalPrice": 1199,
+      "minPrice": null,
+      "maxPrice": null,
+      "sizes": ["2-3Y", "4-5Y", "6-7Y"],
+      "colours": ["Rose", "Beige"],
+      "availability": "available",
+      "isFeatured": false,
+      "createdAt": "2026-12-19T11:50:00Z",
+      "updatedAt": "2026-12-19T11:50:00Z"
+    },
+    {
+      "id": "product-007",
+      "name": "Sand Cotton Oversized Shirt & Trouser",
+      "slug": "sand-cotton-oversized-shirt-trouser",
+      "description": "Minimalist everyday casual wear pairing an airy cream cotton oversized shirt with relaxed sand-beige trousers.",
+      "categoryId": "casual-wear",
+      "images": [
+        "/images/products/casual-wear/sand-cotton-oversized-set.jpg"
+      ],
+      "mainImage": "/images/products/casual-wear/sand-cotton-oversized-set.jpg",
+      "price": 1799,
+      "originalPrice": null,
+      "minPrice": 1599,
+      "maxPrice": 1999,
+      "sizes": ["S", "M", "L", "XL"],
+      "colours": ["Cream", "Beige"],
+      "availability": "available",
+      "isFeatured": false,
+      "createdAt": "2026-12-19T12:00:00Z",
+      "updatedAt": "2026-12-19T12:00:00Z"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "categories": [
+    {
+      "id": "kids-tshirts",
+      "name": "Kids T-Shirts",
+      "slug": "kids-tshirts",
+      "description": "Soft breathable organic cotton tees in playful prints for everyday comfort.",
+      "image": "/images/categories/kids-tshirts.jpg",
+      "isActive": true,
+      "createdAt": "2026-12-19T10:00:00Z"
+    },
+    {
+      "id": "kids-wear",
+      "name": "Kids Wear",
+      "slug": "kids-wear",
+      "description": "Thoughtfully crafted outfits and coordinated sets designed for gentle comfort.",
+      "image": "/images/categories/kids-wear.jpg",
+      "isActive": true,
+      "createdAt": "2026-12-19T10:05:00Z"
+    },
+    {
+      "id": "night-suits",
+      "name": "Night Suits",
+      "slug": "night-suits",
+      "description": "Feather-soft modal and pure cotton piped night suits for restful evenings.",
+      "image": "/images/categories/night-suits.jpg",
+      "isActive": true,
+      "createdAt": "2026-12-19T10:10:00Z"
+    },
+    {
+      "id": "womens-wear",
+      "name": "Women's Wear",
+      "slug": "womens-wear",
+      "description": "Graceful ethnic ensembles and modern silhouettes for festive and daily wear.",
+      "image": "/images/categories/womens-wear.jpg",
+      "isActive": true,
+      "createdAt": "2026-12-19T10:15:00Z"
+    },
+    {
+      "id": "kurtis",
+      "name": "Kurtis",
+      "slug": "kurtis",
+      "description": "Handpicked Chanderi, linen, and embroidered cotton kurtis in soft pastel palettes.",
+      "image": "/images/categories/kurtis.jpg",
+      "isActive": true,
+      "createdAt": "2026-12-19T10:20:00Z"
+    },
+    {
+      "id": "co-ord-sets",
+      "name": "Co-ord Sets",
+      "slug": "co-ord-sets",
+      "description": "Effortlessly tailored two-piece linen and cotton co-ord sets for modern styling.",
+      "image": "/images/categories/co-ord-sets.jpg",
+      "isActive": true,
+      "createdAt": "2026-12-19T10:25:00Z"
+    },
+    {
+      "id": "casual-wear",
+      "name": "Casual Wear",
+      "slug": "casual-wear",
+      "description": "Relaxed everyday shirts, breathable trousers, and minimal capsule staples.",
+      "image": "/images/categories/casual-wear.jpg",
+      "isActive": true,
+      "createdAt": "2026-12-19T10:30:00Z"
+    },
+    {
+      "id": "new-arrivals",
+      "name": "New Arrivals",
+      "slug": "new-arrivals",
+      "description": "Freshly curated boutique pieces that have just arrived in our collection.",
+      "image": "/images/categories/new-arrivals.jpg",
+      "isActive": true,
+      "createdAt": "2026-12-19T10:35:00Z"
+    }
+  ]
+}
