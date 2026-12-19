@@ -10,8 +10,8 @@
         "/images/products/kids-tshirts/product-1797707721873-08b5de88.png"
       ],
       "mainImage": "/images/products/kids-tshirts/product-1797707721873-08b5de88.png",
-      "price": 400,
-      "originalPrice": null,
+      "price": 550,
+      "originalPrice": 1999,
       "minPrice": null,
       "maxPrice": null,
       "sizes": [
@@ -21,15 +21,11 @@
         "XL",
         "XXL"
       ],
-      "colours": [
-        "Cream",
-        "Beige",
-        "Pastel Pink"
-      ],
+      "colours": [],
       "availability": "available",
       "isFeatured": false,
       "createdAt": "2026-12-19T19:15:52.354Z",
-      "updatedAt": "2026-12-19T19:15:52.354Z"
+      "updatedAt": "2026-12-19T20:55:44.004Z"
     }
   ]
 }
