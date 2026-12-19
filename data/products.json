@@ -32,35 +32,6 @@
       "updatedAt": "2026-12-19T19:15:52.354Z"
     },
     {
-      "id": "product-004",
-      "name": "Organic Botanical Kids T-Shirt",
-      "slug": "organic-botanical-kids-tshirt",
-      "description": "Pre-washed 100% organic combed cotton kids T-shirt with gentle botanical prints. Tag-free neck seam for extra comfort during active play.",
-      "categoryId": "kids-tshirts",
-      "images": [
-        "/images/products/kids-tshirts/organic-botanical-tee.jpg"
-      ],
-      "mainImage": "/images/products/kids-tshirts/organic-botanical-tee.jpg",
-      "price": 499,
-      "originalPrice": 699,
-      "minPrice": null,
-      "maxPrice": null,
-      "sizes": [
-        "2-3Y",
-        "4-5Y",
-        "6-7Y",
-        "8-9Y"
-      ],
-      "colours": [
-        "Sage",
-        "Cream"
-      ],
-      "availability": "available",
-      "isFeatured": true,
-      "createdAt": "2026-12-19T11:30:00Z",
-      "updatedAt": "2026-12-19T11:30:00Z"
-    },
-    {
       "id": "product-006",
       "name": "Pastel Organic Kids Comfort Set",
       "slug": "pastel-organic-kids-comfort-set",
