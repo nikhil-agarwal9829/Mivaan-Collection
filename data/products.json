@@ -91,35 +91,6 @@
       "updatedAt": "2026-12-19T11:30:00Z"
     },
     {
-      "id": "product-005",
-      "name": "Beige Organza Silk Kurta Ensemble",
-      "slug": "beige-organza-silk-kurta-ensemble",
-      "description": "Three-piece women's festive kurta ensemble in warm sand beige silk-blend paired with a sheer pastel blush organza dupatta and straight trousers.",
-      "categoryId": "womens-wear",
-      "images": [
-        "/images/products/womens-wear/ivory-organza-kurta-set.jpg"
-      ],
-      "mainImage": "/images/products/womens-wear/ivory-organza-kurta-set.jpg",
-      "price": 2899,
-      "originalPrice": 3499,
-      "minPrice": null,
-      "maxPrice": null,
-      "sizes": [
-        "S",
-        "M",
-        "L",
-        "XL"
-      ],
-      "colours": [
-        "Beige",
-        "Pastel Pink"
-      ],
-      "availability": "available",
-      "isFeatured": false,
-      "createdAt": "2026-12-19T11:40:00Z",
-      "updatedAt": "2026-12-19T11:40:00Z"
-    },
-    {
       "id": "product-006",
       "name": "Pastel Organic Kids Comfort Set",
       "slug": "pastel-organic-kids-comfort-set",
