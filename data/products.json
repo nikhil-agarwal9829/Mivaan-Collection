@@ -30,34 +30,6 @@
       "isFeatured": false,
       "createdAt": "2026-12-19T19:15:52.354Z",
       "updatedAt": "2026-12-19T19:15:52.354Z"
-    },
-    {
-      "id": "product-006",
-      "name": "Pastel Organic Kids Comfort Set",
-      "slug": "pastel-organic-kids-comfort-set",
-      "description": "Coordinated organic cotton kids wear set crafted in soft dusty rose and warm beige tones. Gentle elasticated waist and breathable weave.",
-      "categoryId": "kids-wear",
-      "images": [
-        "/images/products/kids-wear/pastel-cotton-kids-set.jpg"
-      ],
-      "mainImage": "/images/products/kids-wear/pastel-cotton-kids-set.jpg",
-      "price": 899,
-      "originalPrice": 1199,
-      "minPrice": null,
-      "maxPrice": null,
-      "sizes": [
-        "2-3Y",
-        "4-5Y",
-        "6-7Y"
-      ],
-      "colours": [
-        "Rose",
-        "Beige"
-      ],
-      "availability": "available",
-      "isFeatured": false,
-      "createdAt": "2026-12-19T11:50:00Z",
-      "updatedAt": "2026-12-19T11:50:00Z"
     }
   ]
 }
