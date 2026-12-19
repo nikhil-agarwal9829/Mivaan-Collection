@@ -62,35 +62,6 @@
       "updatedAt": "2026-12-19T11:00:00Z"
     },
     {
-      "id": "product-002",
-      "name": "Blush Linen Relaxed Co-ord Set",
-      "slug": "blush-linen-relaxed-co-ord-set",
-      "description": "Two-piece tailored linen co-ord set featuring a relaxed button-down tunic shirt and wide-leg trousers in muted blush beige. Soft drape with side pockets.",
-      "categoryId": "co-ord-sets",
-      "images": [
-        "/images/products/co-ord-sets/blush-linen-coord.jpg"
-      ],
-      "mainImage": "/images/products/co-ord-sets/blush-linen-coord.jpg",
-      "price": 2199,
-      "originalPrice": 2699,
-      "minPrice": null,
-      "maxPrice": null,
-      "sizes": [
-        "XS",
-        "S",
-        "M",
-        "L"
-      ],
-      "colours": [
-        "Pastel Pink",
-        "Beige"
-      ],
-      "availability": "available",
-      "isFeatured": true,
-      "createdAt": "2026-12-19T11:10:00Z",
-      "updatedAt": "2026-12-19T11:10:00Z"
-    },
-    {
       "id": "product-003",
       "name": "Piped Cotton-Modal Night Suit",
       "slug": "piped-cotton-modal-night-suit",
