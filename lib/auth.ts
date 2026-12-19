@@ -73,7 +73,10 @@ export async function verifyAdminCredentials(
   username: string,
   password: string
 ): Promise<{ valid: boolean; reason?: "not_configured" | "invalid" }> {
-  const expectedUser = process.env.ADMIN_USERNAME?.trim() || "";
+  const expectedUser = (process.env.ADMIN_USERNAME?.trim() || "").replace(
+    /^['"]|['"]$/g,
+    ""
+  );
   const expectedHash = getExpectedPasswordHash();
   const secret = getSessionSecret();
 
@@ -81,7 +84,10 @@ export async function verifyAdminCredentials(
     return { valid: false, reason: "not_configured" };
   }
 
-  const usernameMatches = safeEqualString(username.trim(), expectedUser);
+  const usernameMatches = safeEqualString(
+    username.trim().toLowerCase(),
+    expectedUser.toLowerCase()
+  );
   // Always run bcrypt.compare to keep response timing consistent
   const dummyHash = "$2b$12$C6UzMDM.H6dfI/f/IKcEeO7H4e7t7u.zQ7xQe2N8u1q7x2a3b4c5d";
   const passwordMatches = await bcrypt.compare(
