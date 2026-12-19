@@ -102,12 +102,20 @@ function mapGitHubHttpError(status: number, headers: Headers, context: string): 
       `${context}: rate limited (${status})`
     );
   }
-  if (status === 401 || status === 403) {
+  if (status === 401) {
     return new GitHubStorageError(
       "UNAUTHORIZED",
       502,
-      "GitHub authentication failed. Please verify the GitHub token and repository permissions.",
+      "GitHub token is invalid or expired. Please generate a new GitHub token and update GITHUB_TOKEN.",
       `${context}: auth error (${status})`
+    );
+  }
+  if (status === 403) {
+    return new GitHubStorageError(
+      "UNAUTHORIZED",
+      502,
+      "GitHub rejected write access (403). Please edit your Fine-Grained GitHub token and set Repository permissions -> Contents to 'Read and write'.",
+      `${context}: permission error (${status})`
     );
   }
   if (status === 404) {
