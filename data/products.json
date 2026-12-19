@@ -1,6 +1,37 @@
 {
   "products": [
     {
+      "id": "prod-mxuss3dd-3c895a",
+      "name": "Night suits",
+      "slug": "night-suits",
+      "description": "Good fabric",
+      "categoryId": "co-ord-sets",
+      "images": [
+        "/images/products/kids-tshirts/product-1797707721873-08b5de88.png"
+      ],
+      "mainImage": "/images/products/kids-tshirts/product-1797707721873-08b5de88.png",
+      "price": 400,
+      "originalPrice": null,
+      "minPrice": null,
+      "maxPrice": null,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colours": [
+        "Cream",
+        "Beige",
+        "Pastel Pink"
+      ],
+      "availability": "available",
+      "isFeatured": false,
+      "createdAt": "2026-12-19T19:15:52.354Z",
+      "updatedAt": "2026-12-19T19:15:52.354Z"
+    },
+    {
       "id": "product-001",
       "name": "Chanderi Pastel Rose Kurti",
       "slug": "chanderi-pastel-rose-kurti",
@@ -15,8 +46,16 @@
       "originalPrice": 1899,
       "minPrice": null,
       "maxPrice": null,
-      "sizes": ["S", "M", "L", "XL"],
-      "colours": ["Ivory", "Pastel Pink"],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colours": [
+        "Ivory",
+        "Pastel Pink"
+      ],
       "availability": "available",
       "isFeatured": true,
       "createdAt": "2026-12-19T11:00:00Z",
@@ -36,8 +75,16 @@
       "originalPrice": 2699,
       "minPrice": null,
       "maxPrice": null,
-      "sizes": ["XS", "S", "M", "L"],
-      "colours": ["Pastel Pink", "Beige"],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colours": [
+        "Pastel Pink",
+        "Beige"
+      ],
       "availability": "available",
       "isFeatured": true,
       "createdAt": "2026-12-19T11:10:00Z",
@@ -57,8 +104,17 @@
       "originalPrice": 1599,
       "minPrice": null,
       "maxPrice": null,
-      "sizes": ["S", "M", "L", "XL", "XXL"],
-      "colours": ["Pastel Pink", "Cream"],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colours": [
+        "Pastel Pink",
+        "Cream"
+      ],
       "availability": "available",
       "isFeatured": true,
       "createdAt": "2026-12-19T11:20:00Z",
@@ -78,8 +134,16 @@
       "originalPrice": 699,
       "minPrice": null,
       "maxPrice": null,
-      "sizes": ["2-3Y", "4-5Y", "6-7Y", "8-9Y"],
-      "colours": ["Sage", "Cream"],
+      "sizes": [
+        "2-3Y",
+        "4-5Y",
+        "6-7Y",
+        "8-9Y"
+      ],
+      "colours": [
+        "Sage",
+        "Cream"
+      ],
       "availability": "available",
       "isFeatured": true,
       "createdAt": "2026-12-19T11:30:00Z",
@@ -99,8 +163,16 @@
       "originalPrice": 3499,
       "minPrice": null,
       "maxPrice": null,
-      "sizes": ["S", "M", "L", "XL"],
-      "colours": ["Beige", "Pastel Pink"],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colours": [
+        "Beige",
+        "Pastel Pink"
+      ],
       "availability": "available",
       "isFeatured": false,
       "createdAt": "2026-12-19T11:40:00Z",
@@ -120,8 +192,15 @@
       "originalPrice": 1199,
       "minPrice": null,
       "maxPrice": null,
-      "sizes": ["2-3Y", "4-5Y", "6-7Y"],
-      "colours": ["Rose", "Beige"],
+      "sizes": [
+        "2-3Y",
+        "4-5Y",
+        "6-7Y"
+      ],
+      "colours": [
+        "Rose",
+        "Beige"
+      ],
       "availability": "available",
       "isFeatured": false,
       "createdAt": "2026-12-19T11:50:00Z",
@@ -141,8 +220,16 @@
       "originalPrice": null,
       "minPrice": 1599,
       "maxPrice": 1999,
-      "sizes": ["S", "M", "L", "XL"],
-      "colours": ["Cream", "Beige"],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colours": [
+        "Cream",
+        "Beige"
+      ],
       "availability": "available",
       "isFeatured": false,
       "createdAt": "2026-12-19T12:00:00Z",
