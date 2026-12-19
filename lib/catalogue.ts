@@ -39,12 +39,17 @@ export const DEFAULT_SETTINGS: SiteSettings = {
 };
 
 export function getPublicConfig(): PublicConfig {
+  const rawSiteUrl =
+    process.env.NEXT_PUBLIC_SITE_URL?.trim() ||
+    (process.env.VERCEL_URL ? `https://${process.env.VERCEL_URL}` : "") ||
+    "http://localhost:3000";
+  const normalizedUrl = /^https?:\/\//i.test(rawSiteUrl)
+    ? rawSiteUrl
+    : `https://${rawSiteUrl}`;
+
   return {
     whatsappNumber: (process.env.WHATSAPP_NUMBER || "").replace(/\D/g, ""),
-    siteUrl: (process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000").replace(
-      /\/+$/,
-      ""
-    ),
+    siteUrl: normalizedUrl.replace(/\/+$/, ""),
   };
 }
 
