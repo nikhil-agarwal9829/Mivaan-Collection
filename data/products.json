@@ -117,35 +117,6 @@
       "isFeatured": false,
       "createdAt": "2026-12-19T11:50:00Z",
       "updatedAt": "2026-12-19T11:50:00Z"
-    },
-    {
-      "id": "product-007",
-      "name": "Sand Cotton Oversized Shirt & Trouser",
-      "slug": "sand-cotton-oversized-shirt-trouser",
-      "description": "Minimalist everyday casual wear pairing an airy cream cotton oversized shirt with relaxed sand-beige trousers.",
-      "categoryId": "casual-wear",
-      "images": [
-        "/images/products/casual-wear/sand-cotton-oversized-set.jpg"
-      ],
-      "mainImage": "/images/products/casual-wear/sand-cotton-oversized-set.jpg",
-      "price": 1799,
-      "originalPrice": null,
-      "minPrice": 1599,
-      "maxPrice": 1999,
-      "sizes": [
-        "S",
-        "M",
-        "L",
-        "XL"
-      ],
-      "colours": [
-        "Cream",
-        "Beige"
-      ],
-      "availability": "available",
-      "isFeatured": false,
-      "createdAt": "2026-12-19T12:00:00Z",
-      "updatedAt": "2026-12-19T12:00:00Z"
     }
   ]
 }
