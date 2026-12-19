@@ -1,6 +1,32 @@
 {
   "products": [
     {
+      "id": "prod-mxuwiypj-09b3c3",
+      "name": "Korean cotton nightsuit",
+      "slug": "korean-cotton-nightsuit",
+      "description": "Cotton \nBest quality",
+      "categoryId": "co-ord-sets",
+      "images": [
+        "/images/products/kids-tshirts/product-1797713763563-a9f49abf.jpg"
+      ],
+      "mainImage": "/images/products/kids-tshirts/product-1797713763563-a9f49abf.jpg",
+      "price": 550,
+      "originalPrice": 2199,
+      "minPrice": null,
+      "maxPrice": null,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colours": [],
+      "availability": "available",
+      "isFeatured": false,
+      "createdAt": "2026-12-19T21:00:44.837Z",
+      "updatedAt": "2026-12-19T21:00:44.837Z"
+    },
+    {
       "id": "prod-mxuss3dd-3c895a",
       "name": "Night suits",
       "slug": "night-suits",
