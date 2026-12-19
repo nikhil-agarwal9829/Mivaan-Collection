@@ -29,7 +29,17 @@ function getExpectedPasswordHash(): string {
       // fall through to ADMIN_PASSWORD_HASH
     }
   }
-  return process.env.ADMIN_PASSWORD_HASH?.trim() || "";
+  let raw = process.env.ADMIN_PASSWORD_HASH?.trim() || "";
+  if (
+    (raw.startsWith("'") && raw.endsWith("'")) ||
+    (raw.startsWith('"') && raw.endsWith('"'))
+  ) {
+    raw = raw.slice(1, -1).trim();
+  }
+  if (raw.includes("\\$")) {
+    raw = raw.replace(/\\\$/g, "$");
+  }
+  return raw;
 }
 
 export function getAuthConfigStatus(): AuthConfigStatus {
