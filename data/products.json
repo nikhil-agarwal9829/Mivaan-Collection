@@ -32,36 +32,6 @@
       "updatedAt": "2026-12-19T19:15:52.354Z"
     },
     {
-      "id": "product-001",
-      "name": "Chanderi Pastel Rose Kurti",
-      "slug": "chanderi-pastel-rose-kurti",
-      "description": "Breathable ivory Chanderi cotton kurti detailed with delicate pastel rose floral embroidery along the yoke and cuffs. Ideal for daytime gatherings and understated festive elegance.",
-      "categoryId": "kurtis",
-      "images": [
-        "/images/products/kurtis/chanderi-floral-kurti.jpg",
-        "/images/products/kurtis/rose-linen-kurti-look.jpg"
-      ],
-      "mainImage": "/images/products/kurtis/chanderi-floral-kurti.jpg",
-      "price": 1499,
-      "originalPrice": 1899,
-      "minPrice": null,
-      "maxPrice": null,
-      "sizes": [
-        "S",
-        "M",
-        "L",
-        "XL"
-      ],
-      "colours": [
-        "Ivory",
-        "Pastel Pink"
-      ],
-      "availability": "available",
-      "isFeatured": true,
-      "createdAt": "2026-12-19T11:00:00Z",
-      "updatedAt": "2026-12-19T11:00:00Z"
-    },
-    {
       "id": "product-004",
       "name": "Organic Botanical Kids T-Shirt",
       "slug": "organic-botanical-kids-tshirt",
