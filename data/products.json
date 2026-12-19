@@ -62,36 +62,6 @@
       "updatedAt": "2026-12-19T11:00:00Z"
     },
     {
-      "id": "product-003",
-      "name": "Piped Cotton-Modal Night Suit",
-      "slug": "piped-cotton-modal-night-suit",
-      "description": "Ultra-soft pastel blush cotton-modal pajama set finished with crisp ivory contrast piping and mother-of-pearl buttons for cloud-like comfort all night.",
-      "categoryId": "night-suits",
-      "images": [
-        "/images/products/night-suits/blush-piped-night-suit.jpg"
-      ],
-      "mainImage": "/images/products/night-suits/blush-piped-night-suit.jpg",
-      "price": 1299,
-      "originalPrice": 1599,
-      "minPrice": null,
-      "maxPrice": null,
-      "sizes": [
-        "S",
-        "M",
-        "L",
-        "XL",
-        "XXL"
-      ],
-      "colours": [
-        "Pastel Pink",
-        "Cream"
-      ],
-      "availability": "available",
-      "isFeatured": true,
-      "createdAt": "2026-12-19T11:20:00Z",
-      "updatedAt": "2026-12-19T11:20:00Z"
-    },
-    {
       "id": "product-004",
       "name": "Organic Botanical Kids T-Shirt",
       "slug": "organic-botanical-kids-tshirt",
